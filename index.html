@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro-Future Speed Match</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <!-- Écran d'accueil -->
+    <div id="start-screen" class="screen active">
+        <h1 class="glitch" data-text="NEON DASH">NEON DASH</h1>
+        <button id="start-btn">LANCER LE JEU</button>
+    </div>
+
+    <!-- Interface de jeu -->
+    <div id="game-screen" class="screen">
+        <div class="stats">
+            <div class="stat-box">TEMPS: <span id="timer">60</span>s</div>
+            <div class="stat-box">SCORE: <span id="score">0</span></div>
+        </div>
+
+        <div id="target-number">?</div>
+
+        <div class="numpad">
+            <!-- Généré dynamiquement pour plus de flexibilité -->
+        </div>
+    </div>
+
+    <!-- Écran de fin -->
+    <div id="end-screen" class="screen">
+        <h1 class="glow-text">FIN DU JEU</h1>
+        <p>VOTRE SCORE FINAL : <span id="final-score">0</span></p>
+        <button onclick="location.reload()">REJOUER</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
